@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DKTE Society's Textile & Engineering Institute</title>
+  <link rel="stylesheet" href="styleDKTE.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <a href="#home" class="logo-area">
+      <!-- Replace 'logo.png' with your actual DKTE logo image -->
+      <img src="dktelogo.png" alt="DKTE Logo" class="logo-img" />
+      <div class="college-title">
+        <h1>DKTE Society's Textile &amp; Engineering Institute</h1>
+        <p>Empowering Careers Through Engineering &amp; Innovation</p>
+      </div>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#admission">Admission</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Welcome / Hero Section -->
+  <section class="hero" id="home">
+    <h2>Welcome to DKTE College</h2>
+    <p>
+      Build your future with quality education, expert faculty, industry-oriented
+      training and excellent career opportunities.
+    </p>
+    <a href="#admission" class="btn-primary">Apply for Admission</a>
+  </section>
+
+  <!-- Courses Section -->
+  <section class="courses-section" id="courses">
+    <h2 class="section-heading">Our Courses</h2>
+    <p class="section-subtext">Explore our popular undergraduate and postgraduate programs.</p>
+
+    <div class="courses-grid">
+      <div class="course-card">
+        <div class="course-icon">💻</div>
+        <h3>Computer Science &amp; Engg.</h3>
+        <p>
+          Industry-focused program covering software development, data structures,
+          cloud computing, and modern engineering practices.
+        </p>
+      </div>
+
+      <div class="course-card">
+        <div class="course-icon">🧵</div>
+        <h3>Textile Technology</h3>
+        <p>
+          Flagship program blending textile manufacturing, technical textiles,
+          and hands-on laboratory training for global careers.
+        </p>
+      </div>
+
+      <div class="course-card">
+        <div class="course-icon">⚙️</div>
+        <h3>Mechanical Engineering</h3>
+        <p>
+          Comprehensive training in thermal systems, CAD/CAM design, robotics,
+          and manufacturing engineering with practical workshops.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admission Enquiry Form -->
+  <section class="admission-section" id="admission">
+    <h2 class="section-heading">Admission Enquiry</h2>
+    <p class="section-subtext">Fill out the form below to enquire about admissions.</p>
+
+    <div class="form-container">
+      <form id="enquiryForm">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your full name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="Enter your phone number" required />
+        </div>
+
+        <div class="form-group">
+          <label for="course">Select Course</label>
+          <select id="course" required>
+            <option value="">-- Select a Course --</option>
+            <option value="B.Tech Computer Science & Engineering">B.Tech Computer Science &amp; Engineering</option>
+            <option value="B.Tech Textile Technology">B.Tech Textile Technology</option>
+            <option value="B.Tech Mechanical Engineering">B.Tech Mechanical Engineering</option>
+            <option value="B.Tech Electronics & Telecommunication">B.Tech Electronics &amp; Telecommunication</option>
+            <option value="B.Tech AI & Data Science">B.Tech AI &amp; Data Science</option>
+            <option value="MBA / M.Tech">MBA / M.Tech</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Address</label>
+          <textarea id="address" placeholder="Enter your address" required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Submit Enquiry</button>
+        <div class="success-message" id="successMsg">
+          Thank you! Your admission enquiry has been submitted successfully.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <h3>DKTE Society's Textile &amp; Engineering Institute</h3>
+    <p>Address: Rajwada, Ichalkaranji, Maharashtra, India</p>
+    <p>Email: info@dktes.com</p>
+    <p>Phone: +91 230 242 1300</p>
+
+    <div class="footer-bottom">
+      &copy; 2026 DKTE Society's Textile &amp; Engineering Institute. All Rights Reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('enquiryForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('successMsg').style.display = 'block';
+      this.reset();
+    });
+  </script>
+</body>
+</html>
